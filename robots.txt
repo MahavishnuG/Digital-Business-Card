@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mahavishnug.netlify.app/sitemap.xml
